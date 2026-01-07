@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BLOCKCHAIN CLUB</title>
+
+  <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Open+Sans|Candal|Alegreya+Sans">
+  <link rel="stylesheet" type="text/css" href="css/font-awesome.min.css">
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+  <link rel="stylesheet" type="text/css" href="css/imagehover.min.css">
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+  <style>.button {
+    display: inline-block;
+    border-radius: 4px;
+    background-color: rgb(100, 90, 90);
+    border: none;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 23px;
+    padding: 3px;
+    width: 180px;
+    transition: all 0.5s;
+    cursor: pointer;
+    margin: 5px;
+  }
+  
+  .button span {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+  }
+  
+  .button span:after {
+    content: '\00bb';
+    position: absolute;
+    opacity: 0;
+    top: 0;
+    right: -20px;
+    transition: 0.5s;
+  }
+  
+  .button:hover span {
+    padding-right: 25px;
+  }
+  
+  .button:hover span:after {
+    opacity: 1;
+    right: 0;
+  }</style>
+</head>
+
+<body>
+  <!--Navigation bar-->
+  <nav class="navbar navbar-default navbar-fixed-top">
+    <div class="container">
+      <div class="navbar-header">
+        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a class="navbar-brand" href="home.html"><img src="img/blockchain_logo.jpeg" width="80px" height="50px"/></a>
+      </div>
+      <div class="collapse navbar-collapse" id="myNavbar">
+        <ul class="nav navbar-nav navbar-right">
+          <li><a href="#about">About</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!--/ Navigation bar-->
+  
+  <!--Banner-->
+  <div class="banner">
+    <div class="bg-color">
+      <div class="container">
+        <div class="row">
+          <div class="banner-text text-center">
+            <div class="text-border">
+              <h2 class="text-dec">BLOCKCHAIN CLUB</h2>
+            </div>
+            <div class="intro-para text-center quote">
+              <p class="big-text">Powered by Decentralization</p>
+              <p><br></p>
+              <p class="small-text">
+               Blockchain is the revolutionary technology that enables secure, transparent, and decentralized record‑keeping <br>In today’s digital era, blockchain has become highly important due to the massive rise in digital transactions, cryptocurrencies, and decentralized applications<br>From finance to supply chains, healthcare to governance, blockchain is transforming industries by ensuring trust without intermediaries.</p>
+            </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!--/ Banner-->
+  <!--about-->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <div class="row">
+        <div class="header-section text-center">
+          <h2>Who Are We?</h2>
+          <p>We are from the Department of Computer Science and Engineering.<br>Our main objective is to introduce students to real world problems and usecases in the field of Blockchain.</p>
+          <hr class="bottom-line">
+          <h2>What We Do</h2>
+          <p>Following our club’s motto, we train young minds to be acutely aware of the potential of blockchain and its real-world applications — from secure financial transactions and supply chain tracking to digital identity management and smart contracts.</p>
+          <hr class="bottom-line">
+        </div>
+        <div class="feature-info">
+          <div class="fea">
+            <div class="col-md-4">
+              <div class="heading pull-right">
+                <h4>Trainings</h4>
+                <p>We provide training to the students interested in learning more about the world of blockchain. We also aid and guide them in the projects taken up by them.</p>
+              </div>
+              <div class="fea-img pull-left">
+                <i class="fa fa-code"></i>
+              </div>
+            </div>
+          </div>
+          <div class="fea">
+            <div class="col-md-4">
+              <div class="heading pull-right">
+                <h4>Workshops</h4>
+                <p>We bridge the technological gap between the curriculum and the industry by conducting workshops with experienced industry professionals.</p>
+              </div>
+              <div class="fea-img pull-left">
+                <i class="fa fa-laptop"></i>
+              </div>
+            </div>
+          </div>
+          <div class="fea">
+            <div class="col-md-4">
+              <div class="heading pull-right">
+                <h4>Hackathons</h4>
+                <p>To experience real world problems and product development,we provide many fast paced competitions to the students in order to up their game in the blockchain field.</p>
+              </div>
+              <div class="fea-img pull-left">
+                <i class="fa fa-trophy"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--/ about-->
+  <hr class="div-line">
+  <!--events-->
+  <section id="events" class="section-padding">
+    <div class="container">
+      <div class="row">
+        <div class="header-section text-center">
+          <h2>Events</h2>
+          <p>Blockchain club organizes many events offering you the opportunity to engage with emerging technologies<br> in Blockchain through educational seminars, demos, collaboration and networking</p>
+          <hr class="bottom-line">
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 col-sm-6 ">
+          <figure class="imghvr-fold-up">
+            <img src="img/event_reports/ETHToronto.jpeg" class="img-responsive">
+            <figcaption>
+              <h3>
+              <p>ETHToronto.<br>
+                2024-2025
+              </p></h3>
+            </figcaption>
+            <a href="img/event_reports/ethtoronto_report.pdf"></a>
+          </figure>
+        </div>
+        
+        
+        <div class="col-md-4 col-sm-6 ">
+          <figure class="imghvr-fold-up">
+            <img src="img/event_reports/utopia1.o.jpeg" class="img-responsive">
+            <figcaption>
+              <h3>
+              <p>Blockchain Utopia.<br>
+              2024-2025</p></h3>
+            </figcaption>
+            <a href="img/event_reports/utopia1.o.pdf"></a>
+          </figure>
+        </div>
+        <div class="col-md-4 col-sm-6 ">
+            <figure class="imghvr-fold-up">
+              <img src="img/event_reports/ThreatCon.jpeg" class="img-responsive">
+              <figcaption>
+                <h3>
+                <p>ThreatCon.<br>
+                2024-2025</p></h3>
+              </figcaption>
+              <a href="img/event_reports/THREATCON.pdf"></a>
+            </figure>
+          </div>
+          <div class="col-md-4 col-sm-6 ">
+              <figure class="imghvr-fold-up">
+                <img src="img/event_reports/Cipher_chain_Hacltopia.jpeg" class="img-responsive">
+                <figcaption>
+                  <h3>
+                  <p>Cipher Chain Hacktopia.<br>
+                  2024-2025</p></h3>
+                </figcaption>
+                <a href="img/event_reports/Cipher_chain_Hacltopia.pdf"></a>
+              </figure>
+            </div>
+             <div class="col-md-4 col-sm-6 ">
+              <figure class="imghvr-fold-up">
+                <img src="img/event_reports/utopia2.o.jpeg" class="img-responsive">
+                <figcaption>
+                  <h3>
+                  <p>Blockain Utopia2.O.<br>
+                  2025-2026</p></h3>
+                </figcaption>
+                <a href="img/event_reports/Utopia 2.o.pdf"></a>
+              </figure>
+            </div>
+            <div class="col-md-4 col-sm-6 ">
+              <figure class="imghvr-fold-up">
+                <img src="img/event_reports/crypto_carnival.jpeg" class="img-responsive">
+                <figcaption>
+                 <h3>
+                  <p>Crypto Carnival. <br>
+                  2025-2026</p></h3>
+                </figcaption>
+                <a href="img/event_reports/crypto_carnival.pdf"></a>
+              </figure>
+            </div>
+             <div class="col-md-4 col-sm-6 ">
+             <figure class="imghvr-fold-up">
+            <img src="img/event_reports/techhack4.jpeg" class="img-responsive">
+            <figcaption>
+              <h3>
+              <p>TechHack#4.<br>
+                2025-2026
+              </p></h3>
+            </figcaption>
+            <a href="img/event_reports/techhack4.pdf"></a>
+          </figure>
+        </div>
+          </div>
+       </div>  
+      </div>
+    </div>
+  </section>
+  <!--/ events-->
+<!-- Achievements -->
+<section id="achievements" class="section-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <h2 class="section-heading">Achievements</h2>
+                <hr class="bottom-line">
+                <h3 class="section-subheading text-muted">.</h3>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-12">
+                <ul class="timeline">
+                    <li>
+                        <div class="timeline-image">
+                            <img class="img-circle img-responsive" src="img/achiv1.jpeg" alt="">
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4 class="subheading"><br>Runner up at TechXcelerate hackathon.</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="text-muted">From more than 400 teams across the globe, 3 of our students were in the 2nd place. </p>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image">
+                            <img class="img-circle img-responsive" src="img/achiv2.jpeg" alt="">
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4 class="subheading"><br>Avensis 2k25 Hackathon</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="text-muted">Our students secured first place in CSI regional Convention.</p>
+                              
+                            </div>
+                        </div>
+                    </li>
+                     <li>
+                        <div class="timeline-image">
+                            <img class="img-circle img-responsive" src="img/achiv3.jpeg" alt="">
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4 class="subheading"><br>Innoquest#1</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="text-muted">Team Equicode won cosolidation prizes. </p>
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="timeline-image">
+                            <img class="img-circle img-responsive" src="img/achiv4.jpeg" alt="">
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4 class="subheading"><br>Innoquest#1</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="text-muted">Team Tech Titans won cosolidation prizes. </p>
+                            </div>
+                        </div>
+                    </li>
+                   <li class="timeline-inverted">
+                        <div class="timeline-image">
+                            <img class="img-circle img-responsive" src="img/achiv5.jpeg" alt="">
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4 class="subheading"><br>Spark Ideathon</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="text-muted">Our students from team Tech Trios secured 2nd place in spark ideathon.</p>
+                              
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="timeline-image">
+                            <img class="img-circle img-responsive" src="img/achiv6.jpeg" alt="">
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4 class="subheading"><br>Eco-insights Tour.</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="text-muted">Our student being a part of the Eco-insights Tour conducted by AUISC won 1st place. </p>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image">
+                            <img class="img-circle img-responsive" src="img/achiv7.jpeg" alt="">
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4 class="subheading"><br>TechHack#3.</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="text-muted">Our student secured 2nd place in TechHack#3 a 24hours Hackathon. </p>
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="timeline-image">
+                            <img class="img-circle img-responsive" src="img/achiv8.jpeg" alt="">
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4 class="subheading"><br>Spark Ideathon,conducted by Malai Club</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="text-muted">Our student secured 2nd place in Spark Ideathon conducted by Malai Club. </p>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image">
+                            <img class="img-circle img-responsive" src="img/achiv9.jpeg" alt="">
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4 class="subheading"><br>Algorand HackSeries#2</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="text-muted">Our student went into top 10 from all over india at Algorand HackSeries#2.</p>
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="timeline-image">
+                            <img class="img-circle img-responsive" src="img/achiv10.jpeg" alt="">
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4 class="subheading"><br>TechHack#4, Blockchain Domain</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="text-muted">Our student from team anonymous won 1st place in TechHack#4.</p>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image">
+                            <img class="img-circle img-responsive" src="img/achiv11.jpeg" alt="">
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4 class="subheading"><br>TechHack#4, Blockchain Domain</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="text-muted">Our student from team VDN secured 2nd place in TechHack#4.</p>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+<!--/Achievements-->
+
+<!--Testimonial-->
+<section id="testimonials" class="section-padding">
+    <div class="container">
+      <div class="row">
+        <div class="header-section text-center">
+          <h2 class="white">Testimonials</h2>
+          <hr class="bottom-line bg-white">
+        </div>
+        <div class="col-md-6 col-sm-6">
+            <div class="text-comment">
+              <img class="test-img" src="img/risha.jpeg" alt="" style="width:100px">
+              <p class="text-par">" Risha Reddy-Curiosity to capability, ideas to impact-as the President of the Blockchain Club-driven from spearheading Blockchain Utopia, Utopia 2.0, to representing our work on global stages such as ETH Toronto, I brought in a culture of innovation and execution. Having grasped multiple wins in hackathons, elite internships, and industry-wide recognition, my journey reflects leadership, vision, and the power of building beyond boundaries."</p>
+              <p class="text-name">- Minukuri Risha Reddy</p>
+            </div>
+          </div>
+                    <div class="col-md-6 col-sm-6">
+              <div class="text-comment">
+                <img class="test-img" src="img/manish.jpg" alt="" style="width:100px">
+                <p class="text-par">"Manish Reddy — As Vice President of the Blockchain Club, I led and coordinated technical events with zero failure, managed teams efficiently, resolved conflicts, and collaborated closely with faculty and students. I contributed to scaling the club from a small team to a recognized technical body, motivating members toward consistency and accountability. This journey transformed me into a confident leader with strong organizational and problem-solving skills."</p>
+                <p class="text-name">-  Aenugu Manish Reddy</p>
+              </div>
+            </div>
+           <div class="col-md-6 col-sm-6 offset-md-1">
+                  <div class="text-comment">
+                    <img class="test-img" src="img/nithish.jpg" alt="" style="width:100px">
+                    <p class="text-par">"I am Nithish Reddy, serving as the Vice President of Membership in the Blockchain Club, and This journey reinforced my belief that real growth comes from teamwork. By learning through action and creating a natural, engaging environment, participation flourished. Collaboration, trust, and shared intent shaped a high-performing community, reminding me that true leadership means moving forward together with purpose."</p>
+                    <p class="text-name">- Aenugu Nithish Reddy</p>
+                  </div>
+                </div>
+             <div class="col-md-6 col-sm-6">
+          <div class="text-comment">
+            <img class="test-img" src="img/leena_akshaya.jpeg" alt="" style="width:100px">
+            <p class="text-par">"I am Akshaya, as a Vice President of Public Relations in the Blockchain Club, my journey has been truly enriching. The club helped me build leadership and communication skills while nurturing my passion for emerging technologies. It provided a strong platform to learn, collaborate, and grow confidently beyond academics.Overall, my experience in the club has been inspiring and has motivated me to take on new challenges with confidence."</p>
+            <p class="text-name">- Tonduru Leena Akshaya Reddy</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--/ Testimonial-->
+  <!--members-->
+  <section id="team" class="section-padding">
+      <div class="container">
+        <div class="row">
+          <div class="header-section text-center">
+            <h2>Faculty Lead</h2>
+            <hr class="bottom-line">
+          </div>
+          <div class="row justify-content-center">
+          <div class="col-lg-4 col-md-4 col-sm-4">
+            <div class="pm-staff-profile-container">
+              <div class="pm-staff-profile-image-wrapper text-center">
+                <div class="pm-staff-profile-image">
+                  <img src="img/vinayasree.jpg"  alt="" class="img-thumbnail" />
+                </div>
+              </div>
+              <div class="pm-staff-profile-details text-center">
+                <p class="pm-staff-profile-name">P Vinaya Sree</p>
+                <p class="pm-staff-profile-title">Faculty Lead</p>
+              </div>
+            </div>
+          </div>
+          </div>
+           <div class="header-section text-center">
+            <h2>Alumni</h2>
+            <hr class="bottom-line">
+          </div>
+          <div class="row justify-content-center">
+          <div class="col-lg-4 col-md-4 col-sm-4">
+            <div class="pm-staff-profile-container">
+              <div class="pm-staff-profile-image-wrapper text-center">
+                <div class="pm-staff-profile-image">
+                  <img src="img/risha.jpeg" alt="" class="img-thumbnail" width="360px" height="360"/>
+                </div>
+              </div>
+              <div class="pm-staff-profile-details text-center">
+                <p class="pm-staff-profile-name">Minukuri Risha Reddy</p>
+                <p class="pm-staff-profile-title">President</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-4">
+            <div class="pm-staff-profile-container">
+              <div class="pm-staff-profile-image-wrapper text-center">
+                <div class="pm-staff-profile-image">
+                  <img src="img/manish.jpg" alt="" class="img-thumbnail" width="350px" height="350px" />
+                </div>
+              </div>
+              <div class="pm-staff-profile-details text-center">
+                <p class="pm-staff-profile-name">Aenugu Manish Reddy</p>
+                <p class="pm-staff-profile-title">Vice President</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-4">
+            <div class="pm-staff-profile-container">
+              <div class="pm-staff-profile-image-wrapper text-center">
+                <div class="pm-staff-profile-image">
+                  <img src="img/nithish.jpg" alt="" class="img-thumbnail" width="350px" height="350px" />
+                </div>
+              </div>
+              <div class="pm-staff-profile-details text-center">
+                <p class="pm-staff-profile-name">Aenugu Nithish Reddy</p>
+                <p class="pm-staff-profile-title">Vice President Membership</p>
+              </div>
+            </div>
+          </div>
+        <div class="col-lg-4 col-md-4 col-sm-4">
+            <div class="pm-staff-profile-container">
+              <div class="pm-staff-profile-image-wrapper text-center">
+                <div class="pm-staff-profile-image">
+                  <img src="img/leena_akshaya.jpeg" alt="" class="img-thumbnail" width="350px" height="350px" />
+                </div>
+              </div>
+              <div class="pm-staff-profile-details text-center">
+                <p class="pm-staff-profile-name">Leena Akshaya Reddy</p>
+                <p class="pm-staff-profile-title">Vice President Public Realtions</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-4">
+            <div class="pm-staff-profile-container">
+              <div class="pm-staff-profile-image-wrapper text-center">
+                <div class="pm-staff-profile-image">
+                  <img src="img/maitresh.JPG" alt="" class="img-thumbnail" width="350px" height="350px" />
+                </div>
+              </div>
+              <div class="pm-staff-profile-details text-center">
+                <p class="pm-staff-profile-name">MaitreshReddy</p>
+                <p class="pm-staff-profile-title">Social Media Lead</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-4">
+            <div class="pm-staff-profile-container">
+              <div class="pm-staff-profile-image-wrapper text-center">
+                <div class="pm-staff-profile-image">
+                  <img src="img/abdul.jpeg" alt="" class="img-thumbnail" width="350px" height="350px" />
+                </div>
+              </div>
+              <div class="pm-staff-profile-details text-center">
+                <p class="pm-staff-profile-name">Abdul Samad</p>
+                <p class="pm-staff-profile-title">Technical Lead</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-4">
+            <div class="pm-staff-profile-container">
+              <div class="pm-staff-profile-image-wrapper text-center">
+                <div class="pm-staff-profile-image">
+                  <img src="img/poojitha.jpeg" alt="" class="img-thumbnail" width="350px" height="350px" />
+                </div>
+              </div>
+              <div class="pm-staff-profile-details text-center">
+                <p class="pm-staff-profile-name">P.Poojitha</p>
+                <p class="pm-staff-profile-title">Member</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-4">
+            <div class="pm-staff-profile-container">
+              <div class="pm-staff-profile-image-wrapper text-center">
+                <div class="pm-staff-profile-image">
+                  <img src="img/sowjanya.jpeg" alt="" class="img-thumbnail" width="350px" height="350px" />
+                </div>
+              </div>
+              <div class="pm-staff-profile-details text-center">
+                <p class="pm-staff-profile-name">V.sowjanya</p>
+                <p class="pm-staff-profile-title">Member</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-4 col-sm-4">
+              <div class="pm-staff-profile-container">
+                <div class="pm-staff-profile-image-wrapper text-center">
+                  <div class="pm-staff-profile-image">
+                    <img src="img/srikar.jpeg" alt="" class="img-thumbnail" />
+                  </div>
+                </div>
+                <div class="pm-staff-profile-details text-center">
+                  <p class="pm-staff-profile-name">Chirra Srikar</p>
+                  <p class="pm-staff-profile-title">Member</p>
+              </div>
+            </div>
+             </div>
+             </div>
+              <section id="team" class="section-padding">
+              <div class="container">
+              <div class="header-section text-center">
+            <h2>Core Body (2025-2026)</h2>
+            <hr class="bottom-line">
+          </div>
+          <div class="row justify-content-center">
+              <div class="col-lg-4 col-md-4 col-sm-4">
+                  <div class="pm-staff-profile-container">
+                    <div class="pm-staff-profile-image-wrapper text-center">
+                      <div class="pm-staff-profile-image">
+                        <img src="img/nikshiptha.jpeg" alt="" class="img-thumbnail" />
+                      </div>
+                    </div>
+                    <div class="pm-staff-profile-details text-center">
+                      <p class="pm-staff-profile-name">Nikshiptha Reddy</p>
+                      <p class="pm-staff-profile-title">president</p>
+        
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-4">
+                  <div class="pm-staff-profile-container">
+                    <div class="pm-staff-profile-image-wrapper text-center">
+                      <div class="pm-staff-profile-image">
+                        <img src="img/shaganti.jpeg" alt="" class="img-thumbnail" />
+                      </div>
+                    </div>
+                    <div class="pm-staff-profile-details text-center">
+                      <p class="pm-staff-profile-name">Vivek Shaganti</p>
+                      <p class="pm-staff-profile-title">Vice President Membership</p>
+        
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-4">
+                  <div class="pm-staff-profile-container">
+                    <div class="pm-staff-profile-image-wrapper text-center">
+                      <div class="pm-staff-profile-image">
+                        <img src="img/sathish.jpeg" alt="" class="img-thumbnail" />
+                      </div>
+                    </div>
+                    <div class="pm-staff-profile-details text-center">
+                      <p class="pm-staff-profile-name">Sathish Dusharla</p>
+                      <p class="pm-staff-profile-title">Vice President Education and Training</p>
+        
+                    </div>
+                  </div>
+                </div>
+              <div class="col-lg-4 col-md-4 col-sm-4">
+                  <div class="pm-staff-profile-container">
+                    <div class="pm-staff-profile-image-wrapper text-center">
+                      <div class="pm-staff-profile-image">
+                        <img src="img/aishwarya.jpeg" alt="" class="img-thumbnail" />
+                      </div>
+                    </div>
+                    <div class="pm-staff-profile-details text-center">
+                      <p class="pm-staff-profile-name">Aishwarya</p>
+                      <p class="pm-staff-profile-title">Vice President Public Relations</p>
+        
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-4">
+                  <div class="pm-staff-profile-container">
+                    <div class="pm-staff-profile-image-wrapper text-center">
+                      <div class="pm-staff-profile-image">
+                        <img src="img/apuroop.jpeg" alt="" class="img-thumbnail" />
+                      </div>
+                    </div>
+                    <div class="pm-staff-profile-details text-center">
+                      <p class="pm-staff-profile-name">Apuroop Reddy</p>
+                      <p class="pm-staff-profile-title">Secretary</p>
+        
+                    </div>
+                  </div>
+                </div>
+                
+                  <div class="col-lg-4 col-md-4 col-sm-4">
+                      <div class="pm-staff-profile-container">
+                        <div class="pm-staff-profile-image-wrapper text-center">
+                          <div class="pm-staff-profile-image">
+                            <img src="img/vardhan.jpeg" alt="" class="img-thumbnail" />
+                          </div>
+                        </div>
+                        <div class="pm-staff-profile-details text-center">
+                          <p class="pm-staff-profile-name">Sree Vardhan</p>
+                          <p class="pm-staff-profile-title">Treasurer</p>
+            
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-4">
+                        <div class="pm-staff-profile-container">
+                          <div class="pm-staff-profile-image-wrapper text-center">
+                            <div class="pm-staff-profile-image">
+                              <img src="img/deekshitha.jpeg" alt="" class="img-thumbnail" />
+                            </div>
+                          </div>
+                          <div class="pm-staff-profile-details text-center">
+                            <p class="pm-staff-profile-name">Kasireddy Deekshitha Reddy</p>
+                            <p class="pm-staff-profile-title">Technical Lead</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-4 col-sm-4">
+                        <div class="pm-staff-profile-container">
+                          <div class="pm-staff-profile-image-wrapper text-center">
+                            <div class="pm-staff-profile-image">
+                              <img src="img/keerthi.jpeg" alt="" class="img-thumbnail" />
+                            </div>
+                          </div>
+                          <div class="pm-staff-profile-details text-center">
+                            <p class="pm-staff-profile-name">Sai Keerthi Miryala</p>
+                            <p class="pm-staff-profile-title">Amicus Lead</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-4 col-sm-4">
+                        <div class="pm-staff-profile-container">
+                          <div class="pm-staff-profile-image-wrapper text-center">
+                            <div class="pm-staff-profile-image">
+                              <img src="img/bindu.jpeg" alt="" class="img-thumbnail" />
+                            </div>
+                          </div>
+                          <div class="pm-staff-profile-details text-center">
+                            <p class="pm-staff-profile-name">Bindu Deekshita</p>
+                            <p class="pm-staff-profile-title">Social Media Lead</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-4 col-sm-4">
+                        <div class="pm-staff-profile-container">
+                          <div class="pm-staff-profile-image-wrapper text-center">
+                            <div class="pm-staff-profile-image">
+                              <img src="img/vivek.jpeg" alt="" class="img-thumbnail" />
+                            </div>
+                          </div>
+                          <div class="pm-staff-profile-details text-center">
+                            <p class="pm-staff-profile-name">Sri Vivek Chand</p>
+                            <p class="pm-staff-profile-title">Organising Lead</p>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="col-lg-4 col-md-4 col-sm-4">
+                          <div class="pm-staff-profile-container">
+                            <div class="pm-staff-profile-image-wrapper text-center">
+                              <div class="pm-staff-profile-image">
+                                <img src="img/alka.jpeg" alt="" class="img-thumbnail" />
+                              </div>
+                            </div>
+                            <div class="pm-staff-profile-details text-center">
+                              <p class="pm-staff-profile-name">Alka Kumari</p>
+                              <p class="pm-staff-profile-title">Content Lead</p>
+                
+                            </div>
+                          </div>
+                        </div>
+                        </div>
+                
+        </div>
+      </div>
+    </section>
+    <!--/members-->
+  
+  <!--contact-->
+  <footer id="contact" class="footer">
+    <div class="container text-center">
+
+      <h3>Contact Us</h3>
+
+      <h4 style="color:#fff">Blockchain Club</h4>
+      <p>Phone: 9059259052</p>
+      <p>Email: blockchain@anurag.edu.in</p>
+     
+
+      <hr>
+      ©Blockchain Club. All rights reserved. 
+      
+    </div>
+  </footer>
+  <!--/ Footer-->
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery.easing.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/custom.js"></script>
+  <script src="contactform/contactform.js"></script>
+
+</body>
+
+</html>
